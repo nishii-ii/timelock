@@ -1,6 +1,6 @@
 # ✦ TIMELOCK — Your Memories, Your Universe
 
-### 🌐 Live Demo https://timelockk.netlify.app
+### 🌐 Live Demo :  https://timelockk.netlify.app
 
 TIMELOCK is a personal memory-keeping web application designed to preserve your favourite moments in one place. From writing diary entries to uploading photographs and creating time capsules, it gives every memory its own little space.
 ### ✨ Project Preview
